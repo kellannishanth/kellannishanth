@@ -4,13 +4,13 @@
 
 ![Open to work](https://img.shields.io/badge/Open%20to%20work-Ireland-2EA44F?style=for-the-badge)
 
-## 💫 About Me
+## About Me
 
 Hi I'm Kellan. I graduated with an MSc in Computing (Human-Centred AI) from Technological University Dublin. Before that, I finished a BE (Honours) in Computer Science and Engineering (AI & ML).
 
 I build and test machine learning models in Python, and I check whether they are fair, clear and safe to use. My MSc thesis was done with CeADAR as industry partner. It gives small companies a simple checklist to review AI hiring tools under the EU AI Act.
 
-## 🎯 What I Am Looking For
+## What I Am Looking For
 
 I am actively looking for a **graduate or junior role in Ireland** in:
 
@@ -22,19 +22,19 @@ I can work with data from start to finish: cleaning, modelling, testing, explain
 
 ## 📌 Featured Projects
 
-### ⚖️ [Lightweight Bias Risk Assessment Framework (MSc Thesis)](https://github.com/kellannishanth/Lightweight-framework-app)
+### [Lightweight Bias Risk Assessment Framework (MSc Thesis)](https://github.com/kellannishanth/Lightweight-framework-app)
 A checklist web app that helps small companies check AI hiring tools for bias under the EU AI Act. Built with CeADAR as industry partner. Tested with 31 participants. A bias check on a public synthetic hiring dataset found a gender Disparate Impact Ratio of 0.780, below the 0.8 limit.
 [🔗 Live app](https://kellannishanth.github.io/Lightweight-framework-app/) · `Chi-square` `HTML` `JavaScript` `GitHub Pages`
 
-### 🧠 [BrightMind: Fair AI for Autism Screening](https://github.com/kellannishanth/brightmind-fair-autism-screening)
+### [BrightMind: Fair AI for Autism Screening](https://github.com/kellannishanth/brightmind-fair-autism-screening)
 Machine learning model for autism screening, checked for fairness across gender, ethnicity and country. The final model (XGBoost) was chosen by cross-validated F1, and three set-ups were compared: baseline, ethnicity resampling and sensitive features removed. Includes a Streamlit app.
 `Python` `Scikit-learn` `XGBoost` `SMOTE` `Streamlit`
 
-### 🚦 [Explainable Traffic Sign Recognition](https://github.com/kellannishanth/explainable-traffic-sign-recognition)
+### [Explainable Traffic Sign Recognition](https://github.com/kellannishanth/explainable-traffic-sign-recognition)
 Compares simple models with CNNs on the GTSRB traffic sign dataset. HOG with Logistic Regression (94.89%) beat a custom CNN (71.11%) in this setup. MobileNetV2 reached 78.0%, and quantisation kept it at 78.4%. SHAP and Grad-CAM++ show what the models look at.
 `Python` `HOG` `CNN` `MobileNetV2` `TensorFlow Lite` `SHAP` `Grad-CAM++`
 
-### 🚑 [Smart AI-Based Traffic Management System (BE Final-Year Project)](https://github.com/kellannishanth/smart-ai-traffic-management-system)
+### [Smart AI-Based Traffic Management System (BE Final-Year Project)](https://github.com/kellannishanth/smart-ai-traffic-management-system)
 Uses YOLOv11 on live traffic video to count vehicles, find ambulances and give them a green signal. Web dashboard with login and roles.
 `Python` `YOLOv11` `OpenCV` `Django` `SQLite`
 
